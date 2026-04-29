@@ -1,8 +1,22 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "PDLC Guide",
-  description: "An interactive Product Development Lifecycle guide for product managers.",
+  metadataBase: new URL("https://pm-play-book.vercel.app"),
+  title: "PM Play Book",
+  description: "An interactive Product Development Lifecycle guide for product managers, founders, and teams.",
+  applicationName: "PM Play Book",
+  openGraph: {
+    type: "website",
+    url: "https://pm-play-book.vercel.app",
+    siteName: "PM Play Book",
+    title: "PM Play Book",
+    description: "An interactive Product Development Lifecycle guide for product managers, founders, and teams.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "PM Play Book",
+    description: "An interactive Product Development Lifecycle guide for product managers, founders, and teams.",
+  },
 };
 
 export const viewport = {

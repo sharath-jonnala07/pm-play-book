@@ -50,12 +50,19 @@ The project is especially useful for:
 - Visual phase accenting for orientation and readability
 - Vercel-ready project structure
 
+## Live Demo
+
+Wesite URL:
+
+https://pm-play-book.vercel.app/
+
 ## Project Structure
 
 ```text
 .
 ├── app/
 │   ├── globals.css
+│   ├── icon.svg
 │   ├── layout.jsx
 │   └── page.jsx
 ├── pdlc-guide.jsx
@@ -103,6 +110,10 @@ Basic Vercel flow:
 4. Deploy.
 
 No additional build configuration should be required for a standard deployment.
+
+Live deployment:
+
+https://pm-play-book.vercel.app/
 
 ## Future Scope
 
